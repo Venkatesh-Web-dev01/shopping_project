@@ -1,6 +1,6 @@
 # 🛒 UrbanCart – Modern E-Commerce Shopping App
 
-**UrbanCart** is a modern and responsive e-commerce web application built with **React.js and Vite**. It provides a clean shopping interface where users can browse products, filter products by category, manage quantities, add items to a shopping cart, view the cart total, and proceed through a checkout form.## 🎨 Styling & Responsive Design
+**UrbanCart** is a modern and responsive e-commerce web application built with **React.js and Vite**. It provides a clean shopping interface where users can browse products, filter products by category, manage quantities, add items to a shopping cart, view the cart total, and proceed through a checkout form.## 🎨 Styling & Responsive Design. This is online platform like flipcart , meesho , and etc.
 
 <div align="center">
 
