@@ -182,3 +182,4 @@ Possible future enhancements include:
 > Currently being edited in the shopping_project repository by Venkatesh-Web-dev01, the project uses:
 .JavaScript (ES6+) – Core application logic and React components
 .HTML5 – Markup structure (alongside JSX/HTML elements in the README and app structure)
+.CSS3 – Styling and responsive layout
