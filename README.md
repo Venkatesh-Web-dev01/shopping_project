@@ -180,3 +180,4 @@ Possible future enhancements include:
 * MongoDB/d
 
 > Currently being edited in the shopping_project repository by Venkatesh-Web-dev01, the project uses:
+.JavaScript (ES6+) – Core application logic and React components
