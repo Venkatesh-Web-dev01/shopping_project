@@ -178,3 +178,5 @@ Possible future enhancements include:
 * User authentication
 * Backend API integration
 * MongoDB/d
+
+> Currently being edited in the shopping_project repository by Venkatesh-Web-dev01, the project uses:
