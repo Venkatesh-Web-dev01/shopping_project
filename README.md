@@ -14,11 +14,6 @@
 *A modern and responsive e-commerce web application built with React.js, Vite, and CSS3.*
 
 </div>
-
----
----
-
-
 <section class="features-section">
   <h2>✨ Features</h2>
   <ul class="features-list">
@@ -49,7 +44,6 @@
 
 The project is configured with React and the Vite React plugin.
 
-## 🛍️ Products
 
 The application currently demonstrates products across categories such as:
 
