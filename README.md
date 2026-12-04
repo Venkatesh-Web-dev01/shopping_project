@@ -60,9 +60,7 @@ Users can add products to the cart and increase or decrease the quantity of each
 
 The cart dynamically calculates the total based on:
 
-**Product Price × Quantity**
 
-Users can also remove products by reducing their quantity to zero.
 
 ## 🔎 Product Filtering
 
