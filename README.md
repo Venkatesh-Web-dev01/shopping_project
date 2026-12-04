@@ -45,8 +45,6 @@
 The project is configured with React and the Vite React plugin.
 
 
-The application currently demonstrates products across categories such as:
-
 * Electronics
 * Fashion
 * Accessories
