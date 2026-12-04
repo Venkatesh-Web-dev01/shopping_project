@@ -42,7 +42,6 @@
 * **CSS3** – Styling and responsive layout
 * **ESLint** – Code quality and linting
 
-The project is configured with React and the Vite React plugin.
 
 
 * Electronics
