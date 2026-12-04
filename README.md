@@ -43,11 +43,6 @@
 * **ESLint** – Code quality and linting
 
 
-
-* Electronics
-* Fashion
-* Accessories
-
 Example products include:
 
 * Wireless Earbuds
