@@ -181,7 +181,10 @@ npm run dev
 Bash
 npm run build
 
-4.
+4.Preview Build — Locally test the compiled production bundle before deploying:
+
+Bash
+npm run preview
 
 Application Architecture:
 
