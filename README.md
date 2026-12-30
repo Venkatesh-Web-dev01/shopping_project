@@ -169,3 +169,5 @@ Possible future enhancements include:
 .CSS3 – Styling and responsive layout
 
 Application Architecture:
+>Entry & Core UI: Driven by index.html, src/main.jsx, and src/App.jsx using JavaScript (ES6+), React, HTML5, and CSS3.
+
