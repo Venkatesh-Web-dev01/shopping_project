@@ -176,7 +176,12 @@ npm run dev
 
 2.Code Quality Checks — eslint.config.js enforces recommended JavaScript rules along with React Hooks and React Refresh rules during development.
 
-3.
+3.Production Build — Bundle and optimize the app for deployment:
+
+Bash
+npm run build
+
+4.
 
 Application Architecture:
 
