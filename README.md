@@ -174,7 +174,9 @@ Development Workflow:
 Bash
 npm run dev
 
-2.
+2.Code Quality Checks — eslint.config.js enforces recommended JavaScript rules along with React Hooks and React Refresh rules during development.
+
+3.
 
 Application Architecture:
 
