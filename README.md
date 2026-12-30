@@ -170,19 +170,19 @@ Possible future enhancements include:
 
 Development Workflow:
 
-1.Local Development — Run the Vite dev server to start coding with Hot Module Replacement (HMR), so UI and state changes appear immediately in the browser:
+1.Local Development : Run the Vite dev server to start coding with Hot Module Replacement (HMR), so UI and state changes appear immediately in the browser:
 
 Bash
 npm run dev
 
-2.Code Quality Checks — eslint.config.js enforces recommended JavaScript rules along with React Hooks and React Refresh rules during development.
+2.Code Quality Checks : eslint.config.js enforces recommended JavaScript rules along with React Hooks and React Refresh rules during development.
 
-3.Production Build — Bundle and optimize the app for deployment:
+3.Production Build : Bundle and optimize the app for deployment:
 
 Bash
 npm run build
 
-4.Preview Build — Locally test the compiled production bundle before deploying:
+4.Preview Build : Locally test the compiled production bundle before deploying:
 
 Bash
 npm run preview
