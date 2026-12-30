@@ -169,5 +169,7 @@ Possible future enhancements include:
 .CSS3 – Styling and responsive layout
 
 Application Architecture:
+
 >Entry & Core UI: Driven by index.html, src/main.jsx, and src/App.jsx using JavaScript (ES6+), React, HTML5, and CSS3.
 >Planned/Core Features: Component-based UI, dynamic state management, product filtering, cart operations, and responsive layouts.
+>Future Enhancements: User authentication, backend API integration, and database support (MongoDB).
