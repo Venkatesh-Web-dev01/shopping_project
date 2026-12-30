@@ -169,6 +169,12 @@ Possible future enhancements include:
 .CSS3 – Styling and responsive layout
 
 Development Workflow:
+1.Local Development — Run the Vite dev server to start coding with Hot Module Replacement (HMR), so UI and state changes appear immediately in the browser:
+
+Bash
+npm run dev
+
+2.
 
 Application Architecture:
 
