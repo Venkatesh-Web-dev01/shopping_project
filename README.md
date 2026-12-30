@@ -167,3 +167,5 @@ Possible future enhancements include:
 .JavaScript (ES6+) – Core application logic and React components
 .HTML5 – Markup structure (alongside JSX/HTML elements in the README and app structure)
 .CSS3 – Styling and responsive layout
+
+Application Architecture:
